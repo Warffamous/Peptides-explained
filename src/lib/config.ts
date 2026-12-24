@@ -53,4 +53,7 @@ export function visibleJurisdictions(code: string): Jurisdiction[] {
   return visibleCodes(getLocale(code));
 }
 
+/** The date in the footer: news, rules and approvals up to this day have been taken into account. */
 export const CONTENT_AS_OF = new Date(site.contentAsOf);
+/** The first complete version. JSON-LD `datePublished`, and `lastReviewed` of the built-in pages until they are reviewed again. */
+export const FIRST_VERSION = new Date(site.firstVersion);

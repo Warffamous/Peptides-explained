@@ -55,6 +55,9 @@ const boot = `(function(d,w){d.documentElement.classList.add('js');try{var k=d.c
   `if(ss.getItem('pe-pseudo')==='rtl'){h.dir='rtl';h.dataset.pseudo='rtl'}}catch(e){}})(document,window)`;
 ---
 <meta charset="utf-8" />
+{/* Google Search Console ownership: the home pages (/, /en/, /nl/) carry this tag. Do not remove it: without it
+    Google drops the site's verification. It was first added by hand in the hosting repository (November 2026). */}
+{routeKey === '' && !notFound && <meta name="google-site-verification" content="XzCcKAx2VmksUDCW64WArqIsCV1I18lzSZrEcgudIrs" />}
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{fullTitle}</title>
 <meta name="description" content={description} />

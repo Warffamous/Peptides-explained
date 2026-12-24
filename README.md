@@ -88,7 +88,7 @@ warnings in the files it touches.
 config/
   locales.json            locales, their status (planned | preview | published), fallback, their
                           readers' jurisdictions (full and notes) and printsEmergencyNumbers
-  site.json               brand, canonical site URL, "content as of" date
+  site.json               brand, canonical site URL, "content as of" date (footer), date of the first version
   link-allowlist.json     the only hosts any page may link to
   commerce-tokens.json    commerce words per locale; a link or button containing one fails the build
   readability-waivers.json  time-boxed waivers for the plain-language limits

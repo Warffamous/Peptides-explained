@@ -2,7 +2,7 @@
  * schema.org structured data. reviewedBy is emitted ONLY for an active, named person — never for
  * a placeholder — so the YMYL trust signal is true rather than decorative.
  */
-import { SITE } from './config';
+import { FIRST_VERSION, SITE } from './config';
 import { getPerson } from './data';
 import { canonicalUrl } from './urls';
 import { isoDate } from './format';
@@ -38,7 +38,7 @@ export function webPage(opts: {
     isAccessibleForFree: true,
     lastReviewed: isoDate(opts.lastReviewed),
     dateModified: isoDate(opts.lastReviewed),
-    datePublished: isoDate(opts.opinion?.published ?? new Date(SITE.contentAsOf)),
+    datePublished: isoDate(opts.opinion?.published ?? FIRST_VERSION),
     publisher: publisher(opts.locale),
     author: opts.opinion ? { '@type': 'Organization', name: getPerson(opts.opinion.signedBy).name } : publisher(opts.locale),
     ...(rv ? { reviewedBy: rv } : {}),

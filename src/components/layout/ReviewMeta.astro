@@ -32,7 +32,7 @@ const corrections = CORRECTIONS.filter((c) => c.kind !== 'publication' && c.rout
     {corrections.length > 0 && (
       <div class="review-meta__item">
         <dt><a href={routeUrl(locale, 'about/corrections')}>{t(locale, 'common.review.correctionsLink')}</a></dt>
-        <dd>{corrections.map((c) => <time datetime={isoDate(c.date)}>{t(locale, 'common.review.corrected', { date: formatDate(locale, c.date) })}</time>)}</dd>
+        <dd>{corrections.map((c, i) => <>{i > 0 && ', '}<time datetime={isoDate(c.date)}>{t(locale, 'common.review.corrected', { date: formatDate(locale, c.date) })}</time></>)}</dd>
       </div>
     )}
   </dl>
