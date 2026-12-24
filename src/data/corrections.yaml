@@ -10,6 +10,18 @@
 # routes: route keys affected ("compounds/bpc-157"); "*" = the whole site.
 # Never invent an entry. Every substantive entry says what was wrong, what it says now, and the source.
 
+- id: en-rules-and-safety-2026-12-24
+  date: 2026-12-24
+  kind: regulatory-update
+  routes: ["compounds/bpc-157", "compounds/tb-500", "compounds/kpv", "compounds/semax", "compounds/epitalon", "compounds/mots-c", "compounds/aod-9604", "compounds/cjc-1295", "compounds/ipamorelin", "compounds/thymosin-alpha-1", "compounds/melanotan-ii", "compounds/retatrutide", "compounds/semaglutide", "compounds/tirzepatide", "legal/us", "legal/ca", "legal/au", "legal/whats-changing", "legal-routes", "start-here", "safety/product-risk", "basics/why-not-a-pill", "evidence/evidence-grading", "history/timeline", "history/the-croatian-lab"]
+  locales: [en]
+
+- id: nl-rules-and-safety-2026-12-24
+  date: 2026-12-24
+  kind: regulatory-update
+  routes: ["compounds/tirzepatide", "compounds/semaglutide", "compounds/retatrutide", "compounds/bpc-157", "compounds/tb-500", "compounds/kpv", "compounds/semax", "compounds/epitalon", "compounds/mots-c", "compounds/aod-9604", "compounds/cjc-1295", "compounds/ipamorelin", "compounds/thymosin-alpha-1", "compounds/melanotan-ii", "legal/eu", "legal/whats-changing", "legal-routes", "start-here", "safety/monitoring", "safety/product-risk", "basics/why-not-a-pill", "basics/how-signalling-works", "evidence/evidence-grading", "history/timeline", "history/the-croatian-lab"]
+  locales: [nl]
+
 - id: en-o17-corrections-2026-11-04
   date: 2026-11-04
   kind: substantive

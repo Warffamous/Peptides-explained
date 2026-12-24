@@ -54,13 +54,13 @@ regulatory:
   - { jurisdiction: BE, status: investigational, as_of: 2026-10-20, sources: [be-medicines-law-1964, ema-medicines-json, ctgov-nct06383390, ctgov-nct07165028] }
   # UK re-checked on 23 October 2026 (MHRA Products: no substance entry); CA and AU merged from
   # research/refocus/status/retatrutide.yaml (fact-checked 24 October 2026): not authorised, in Lilly trials with
-  # Canadian and Australian sites (Health Canada's trial portal lists the same ten trials). No AU schedule field: the
-  # Poisons Standard does not name retatrutide; only the TGA's advertising page calls it prescription-only as a
-  # 'derivative of semaglutide or dulaglutide' (legal-review question, research/refocus-notes/merge.md).
+  # Canadian and Australian sites (Health Canada's trial portal lists the same ten trials). AU, 24 December 2026: the
+  # Poisons Standard names retatrutide in Schedule 4 from 11 December 2026 (TGA notice of final decisions), which also
+  # says it is investigational, not approved and not in the ARTG.
   - { jurisdiction: UK, status: investigational, as_of: 2026-10-23, sources: [mhra-2025-retatrutide-seizure, mhra-2026-07-no-summer-shortcut, mhra-2026-10-counterfeit-pens, uk-hmr-2012-reg-46, ctgov-nct06383390, uk-mhra-substance-index-status-a-2026-10-24] }
   - { jurisdiction: US, status: investigational, as_of: 2026-10-20, sources: [fda-unapproved-glp1-concerns, usc-21-355, sec-lilly-2026-q2-results, ctgov-nct07629401] }
   - { jurisdiction: CA, status: investigational, as_of: 2026-10-23, sources: [ca-dpd-extract-search-status-a-2026-10-24, ca-dhpp-review-search-status-a-2026-10-24, ca-hc-sur-search-status-a-2026-10-24, ca-ctgov-retatrutide-ca-au-2026-10-24, ca-hc-ctsp-retatrutide-2026-10-24, ctgov-nct06383390, ctgov-nct07165028] }
-  - { jurisdiction: AU, status: investigational, as_of: 2026-10-23, sources: [au-artg-search-australia-legal-2026-10-24, au-tga-pmr-search-retatrutide-2026-10-26, au-tga-under-evaluation-search-retatrutide-2026-10-26, au-tga-2026-09-retatrutide-counterfeit, ca-ctgov-retatrutide-ca-au-2026-10-24, au-anzctr-search-status-a-2026-10-24, ctgov-nct06383390, ctgov-nct07165028] }
+  - { jurisdiction: AU, status: investigational, as_of: 2026-12-24, schedule: { code: S4, note: "Prescription only medicine from 11 December 2026.", sources: [au-tga-2026-12-poisons-standard-retatrutide] }, sources: [au-tga-2026-12-poisons-standard-retatrutide, au-artg-search-australia-legal-2026-10-24, au-tga-pmr-search-retatrutide-2026-10-26, au-tga-under-evaluation-search-retatrutide-2026-10-26, au-tga-2026-09-retatrutide-counterfeit, ca-ctgov-retatrutide-ca-au-2026-10-24, au-anzctr-search-status-a-2026-10-24, ctgov-nct06383390, ctgov-nct07165028] }
   # Not named on the 2026 or 2027 List; falls under the S0 definition ("drugs under pre-clinical or
   # clinical development", no approval anywhere, not covered by another section). See research notes.
   - { jurisdiction: WADA, status: prohibited, wada_section: S0, wada_scope: at-all-times, as_of: 2026-10-20, sources: [wada-2026-list-en, wada-2027-list-en, wada-2027-list-explanatory-note, ukad-2027-list-summary] }
@@ -85,12 +85,15 @@ studies:
   - { id: transcend-t2d-1, source: bajaj-2026-transcend-t2d-1, year: 2026, species: human, n: 537, design: phase-3, funding: industry, group: originating, blinded: true, controlled: true }
   - { id: triumph-2, source: bellido-2026-triumph-2, year: 2026, species: human, n: 1152, design: phase-3, funding: industry, group: originating, blinded: true, controlled: true }
   - { id: triumph-1, source: jastreboff-2026-triumph-1, year: 2026, species: human, n: 2339, design: phase-3, funding: industry, group: originating, blinded: true, controlled: true }
+  # Published online 8 November 2026 (NEJM); the article could not be opened on 24 December 2026, see the source note.
+  - { id: triumph-4, source: schnitzer-2026-triumph-4, year: 2026, species: human, n: 445, design: phase-3, funding: industry, group: originating, blinded: true, controlled: true }
   - { id: pasqualotto-2024-meta-analysis, source: pasqualotto-2024-retatrutide-meta-analysis, year: 2024, species: human, n: 640, design: meta-analysis, funding: undisclosed, group: independent, blinded: null, controlled: true }
   # --- humans: independent, outside trials
   - { id: sehgal-2026-social-media, source: sehgal-2026-retatrutide-social-media, year: 2026, species: human, n: 13589, design: observational, funding: academic, group: independent, blinded: false, controlled: false }
   - { id: carneiro-2026-detection, source: carneiro-2026-retatrutide-antidoping, year: 2026, species: human, n: 4, design: pk, funding: government, group: independent, blinded: false, controlled: false }
   - { id: buzzi-2026-case, source: buzzi-2026-retatrutide-case-report, year: 2026, species: human, n: 1, design: case-report, funding: not-applicable, group: independent, blinded: false, controlled: false }
   - { id: branine-2026-case, source: branine-2026-retatrutide-ketosis-case, year: 2026, species: human, n: 1, design: case-report, funding: not-applicable, group: independent, blinded: false, controlled: false }
+  - { id: giles-2026-toxicity, source: giles-2026-retatrutide-toxicity, year: 2026, species: human, n: 16, design: case-series, funding: undisclosed, group: independent, blinded: false, controlled: false }
   # --- products
   - { id: piatkowski-2026-product-testing, source: piatkowski-2026-retatrutide-product-testing, year: 2026, species: not-applicable, n: null, design: analytical, funding: mixed, group: independent, blinded: null, controlled: false }
 authorised_products: []

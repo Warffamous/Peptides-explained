@@ -60,7 +60,9 @@ regulatory:
   # UK re-checked on 23 October 2026 (MHRA Products: no results); CA and AU merged from
   # research/refocus/status/cjc-1295.yaml (fact-checked 24 October 2026).
   - { jurisdiction: UK, status: not-authorised, as_of: 2026-10-23, sources: [uk-hmr-2012-reg-46, fda-pcac-2024-cjc1295-briefing, mhra-products-search-cjc-1295-ipamorelin] }
-  - { jurisdiction: US, status: not-authorised, as_of: 2026-10-22, sources: [fda-pcac-2024-cjc1295-briefing, fda-pcac-2024-12-minutes, fda-category-2-safety-risks, fda-503a-categories-2026-05, federalregister-cjc1295-search-2026-10-22] }
+  # US re-checked 24 December 2026 for compounding: the FDA proposed on 15 December 2026 to keep it off the 503A list
+  # (comments until 16 February 2027). Approval status unchanged.
+  - { jurisdiction: US, status: not-authorised, as_of: 2026-12-24, sources: [fda-pcac-2024-cjc1295-briefing, fda-pcac-2024-12-minutes, fda-category-2-safety-risks, fda-503a-categories-2026-05, federalregister-cjc1295-search-2026-10-22, fr-2026-25439-503a-proposed-rule] }
   - { jurisdiction: CA, status: not-authorised, as_of: 2026-10-23, sources: [ca-dpd-search-status-b-2026-10-23, ca-dpd-extract-search-status-b-2026-10-23, ca-noc-search-status-b-2026-10-23, ca-hc-2026-04-think-twice-peptides, fda-pcac-2024-cjc1295-briefing] }
   # AU: no schedule field (lead's decision, 24 October 2026). The Poisons Standard lists '# CJC-1295 (CAS No.
   # 863288-34-0)' in Schedule 4 and Appendix D, but that CAS number is the form WITHOUT DAC; whether the DAC molecule
